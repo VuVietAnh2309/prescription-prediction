@@ -1,0 +1,5 @@
+Thứ tự các loại thuốc trong một đơn thuốc (toa thuốc)
+1. Thuốc kê đơn quan trọng nhất trước
+2. Thuốc theo nhóm dược lý
+3. Thuốc theo đường dùng
+4. Thuốc theo thời gian dùng trong ngày

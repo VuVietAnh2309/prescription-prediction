@@ -1,0 +1,17 @@
+os
+python-dotenv
+llama-index
+seaborn
+matplotlib
+pandas
+openai
+streamlit
+langchain-community
+langchain
+google-generativeai
+faiss-cpu
+transformers
+sentence-transformers
+pymongo
+flask
+flasgger

@@ -1,0 +1,110 @@
+Thống kê tần suất sử dụng thuốc tương ứng với mã bệnh
+1. Mã bệnh I10
+- Amdepin Duo: xuất hiện 2121 lần
+- Aspirin: xuất hiện 215 lần
+- Atoris: xuất hiện 923 lần
+- Bisoprolol: xuất hiện 1272 lần
+- Bivitanpo: xuất hiện 1269 lần
+- Catavastatin: xuất hiện 866 lần
+- Concor: xuất hiện 505 lần
+- DogrelSaVi: xuất hiện 928 lần
+- Dorocron MR: xuất hiện 213 lần
+- Glumeform: xuất hiện 321 lần
+- Hyvalor plus: xuất hiện 441 lần
+- Insuact: xuất hiện 1162 lần
+- Kavasdin: xuất hiện 833 lần
+- Lipotatin: xuất hiện 391 lần
+- Metformin: xuất hiện 383 lần
+- Pantoprazol: xuất hiện 563 lần
+- Prololsavi: xuất hiện 1204 lần
+- Stradiras: xuất hiện 591 lần
+- Telmisartan: xuất hiện 465 lần
+- Tunadimet: xuất hiện 843 lần
+
+2. Mã bệnh E11
+- Amdepin Duo: xuất hiện 562 lần
+- Aspirin: xuất hiện 97 lần
+- Atoris: xuất hiện 724 lần
+- Bisoprolol: xuất hiện 320 lần
+- Bivitanpo: xuất hiện 949 lần
+- Catavastatin: xuất hiện 330 lần
+- Concor: xuất hiện 29 lần
+- DogrelSaVi: xuất hiện 224 lần
+- Dorocron MR: xuất hiện 1342 lần
+- Glumeform: xuất hiện 999 lần
+- Hyvalor plus: xuất hiện 13 lần
+- Insuact: xuất hiện 943 lần
+- Kavasdin: xuất hiện 877 lần
+- Lipotatin: xuất hiện 311 lần
+- Metformin: xuất hiện 400 lần
+- Pantoprazol: xuất hiện 65 lần
+- Prololsavi: xuất hiện 275 lần
+- Stradiras: xuất hiện 1156 lần
+- Telmisartan: xuất hiện 400 lần
+- Tunadimet: xuất hiện 147 lần
+
+3. Mã bệnh I25
+- Amdepin Duo: xuất hiện 44 lần
+- Aspirin: xuất hiện 410 lần
+- Atoris: xuất hiện 429 lần
+- Bisoprolol: xuất hiện 571 lần
+- Bivitanpo: xuất hiện 756 lần
+- Catavastatin: xuất hiện 72 lần
+- Concor: xuất hiện 194 lần
+- DogrelSaVi: xuất hiện 540 lần
+- Dorocron MR: xuất hiện 65 lần
+- Glumeform: xuất hiện 92 lần
+- Hyvalor plus: xuất hiện 53 lần
+- Insuact: xuất hiện 333 lần
+- Kavasdin: xuất hiện 197 lần
+- Lipotatin: xuất hiện 131 lần
+- Metformin: xuất hiện 209 lần
+- Pantoprazol: xuất hiện 340 lần
+- Prololsavi: xuất hiện 280 lần
+- Stradiras: xuất hiện 50 lần
+- Telmisartan: xuất hiện 63 lần
+- Tunadimet: xuất hiện 406 lần
+
+4. mã bệnh E78
+- Amdepin Duo: xuất hiện 27 lần
+- Aspirin: xuất hiện 12 lần
+- Atoris: xuất hiện 87 lần
+- Bisoprolol: xuất hiện 39 lần
+- Bivitanpo: xuất hiện 9 lần
+- Catavastatin: xuất hiện 282 lần
+- Concor: xuất hiện 15 lần
+- DogrelSaVi: xuất hiện 45 lần
+- Dorocron MR: xuất hiện 26 lần
+- Glumeform: xuất hiện 15 lần
+- Hyvalor plus: xuất hiện 322 lần
+- Insuact: xuất hiện 83 lần
+- Kavasdin: xuất hiện 30 lần
+- Lipotatin: xuất hiện 71 lần
+- Metformin: xuất hiện 101 lần
+- Pantoprazol: xuất hiện 16 lần
+- Prololsavi: xuất hiện 19 lần
+- Stradiras: xuất hiện 20 lần
+- Telmisartan: xuất hiện 7 lần
+- Tunadimet: xuất hiện 60 lần
+
+5. mã bệnh I69.3
+- Amdepin Duo: xuất hiện 95 lần
+- Aspirin: xuất hiện 312 lần
+- Atoris: xuất hiện 231 lần
+- Bisoprolol: xuất hiện 111 lần
+- Bivitanpo: xuất hiện 143 lần
+- Catavastatin: xuất hiện 58 lần
+- Concor: xuất hiện 16 lần
+- DogrelSaVi: xuất hiện 214 lần
+- Dorocron MR: xuất hiện 14 lần
+- Glumeform: xuất hiện 21 lần
+- Hyvalor plus: xuất hiện 11 lần
+- Insuact: xuất hiện 216 lần
+- Kavasdin: xuất hiện 203 lần
+- Lipotatin: xuất hiện 73 lần
+- Metformin: xuất hiện 40 lần
+- Pantoprazol: xuất hiện 71 lần
+- Prololsavi: xuất hiện 109 lần
+- Stradiras: xuất hiện 8 lần
+- Telmisartan: xuất hiện 103 lần
+- Tunadimet: xuất hiện 254 lần
