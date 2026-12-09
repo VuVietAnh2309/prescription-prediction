@@ -1,2 +1,4 @@
 .env
 rag_gemini.ipynb
+__pycache__/
+*.pyc
